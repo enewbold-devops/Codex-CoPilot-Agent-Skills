@@ -41,6 +41,8 @@ Do not convert assumptions, implementation claims, or code inspection alone into
 
 ## Profile-Aware Verification
 
+For protected, durable or mixed work verify the operation IDs, identity hops and limits of the access record. Use [assessment scenarios](../../docs/architecture/profiles/assessment-scenarios.md) for engineering guidance changes. Record simulated outcomes separately from live coverage. Stay within the authorized test scope.
+
 Read the [profile selection guide](../../docs/architecture/profiles/README.md), selected profile and approved solution record. Build a verification matrix for applicable profile gates, using PASS, FAIL, BLOCKED, NOT VERIFIED or justified N/A. Preserve independent execution and do not fix production code yourself. For documentation-only work inspect actual files, links, consistency and scope; runtime and harness discovery remain NOT VERIFIED unless exercised.
 
 Verify native ESM JavaScript source/build conventions, no TS/TSX source or TypeScript compilation requirement, runtime schemas, documented classes and contracts, protocol initialization, discovery, tool calls, structured errors and handoff mapping. Tier 1 additionally test independent concurrent requests, malformed arguments, forbidden operations, SSRF/redirects, oversized payloads, upstream failures, timeouts, quotas, redaction and no durable session dependence. Separate local Node results, deployed Sites tool execution, public Site access, anonymous external MCP client access (if required) and plugin distribution. A successful local test or a public website cannot prove another gate. Record actual runtime, client and commands/flows. Mark unsupported or unavailable checks truthfully.

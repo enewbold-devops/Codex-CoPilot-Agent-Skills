@@ -7,6 +7,8 @@ description: Qualify new public stateless MCP opportunities for AI Engine using 
 
 Follow [AGENTS.md](../../../AGENTS.md), [profile selection](../../../docs/architecture/profiles/README.md) and [Tier 1](../../../docs/architecture/profiles/tier-1-public-stateless-mcp.md). The Engineering Lead owns the assessment; the Solution Architect validates technical feasibility. Use the [assessment template](references/opportunity-assessment-template.md) and [qualification rules](references/qualification-rules.md). This is an engineering-time discovery skill, not a runtime plugin skill or release authorization.
 
+If any path uses private inputs, protected joins, delegated identity, writes or durable work, hand that path to [architecture impact analysis](../enewbold-architecture-impact-analysis/SKILL.md). Retain only independently isolated public reads here. An offline example does not qualify the target for Tier 1.
+
 ## Workflow
 
 1. Establish the opportunity envelope: organization, products/services, intended audience, stakeholder journey, actual challenge, desired outcome, constraints and exclusions. Distinguish documented problems from hypotheses. For missing details that do not prevent discovery, record assumptions; do not fabricate stakeholder feedback.

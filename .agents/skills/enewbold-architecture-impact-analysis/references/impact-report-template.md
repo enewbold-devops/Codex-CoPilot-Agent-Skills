@@ -17,6 +17,9 @@ Identify MCP, UI, adapter, database, Dataverse, or deployment contracts that cha
 ## Data Ownership
 State the system of record for affected data and whether new persistence is proposed.
 
+## Access and identity record
+For protected, mixed or unresolved scope, attach or link the [worksheet](access-record.md). Carry operation IDs and the permitted work forward. Return only the applicable sections for a planning request.
+
 ## Trust and Tenant Boundaries
 Describe how identity, tenant context, credentials, and untrusted input flow through the change.
 

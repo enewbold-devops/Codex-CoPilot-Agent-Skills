@@ -29,6 +29,8 @@ For implementation check native ESM JavaScript, documented classes/contracts, ru
 
 Tier 2/3 retain applicable auth, tenant, credential, write, migration and hosting checks. Tier 3 additionally tests duplicates/out-of-order events, restart/recovery, stale approvals, ambiguous writes, compensation, worker isolation and audit. Use safe approved environments. Mandatory unresolved gates block release; N/A requires evidence.
 
+For protected or mixed work trace every operation and result to the [access record](../enewbold-architecture-impact-analysis/references/access-record.md). Include same-tenant wrong owner, wrong downstream audience, expired authority, partial source coverage, overbroad output and attempted writes during observation. Check that an offline adapter cannot contact a provider. For guidance changes, exercise relevant [assessment scenarios](../../../docs/architecture/profiles/assessment-scenarios.md) and record the harness and actual result.
+
 ## Workflow
 
 1. Reconstruct the verification target.

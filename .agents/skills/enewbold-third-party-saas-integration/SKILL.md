@@ -17,6 +17,8 @@ Tier 1: inventory source documentation, rights, data scope, version, quota and a
 
 Tier 2/3: preserve trusted account/tenant context, approved credentials, encrypted integration state, least privilege and authorized writes where required; Tier 3 recovery/idempotency. Do not bypass controls or expose raw sensitive responses.
 
+For protected adapters use the [access record](../enewbold-architecture-impact-analysis/references/access-record.md) to verify the configured provider edition, company or account, supported authorization flow, operation mapping, grant and destination. Treat a catalog as candidate evidence. Missing authority or provider configuration blocks the live path. An approved synthetic adapter must never fall back to the network.
+
 ## Workflow
 
 1. Establish the approved platform contract.

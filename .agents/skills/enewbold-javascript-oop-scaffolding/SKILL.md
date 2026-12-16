@@ -11,6 +11,18 @@ Follow [AGENTS.md](../../../AGENTS.md), [profile selection](../../../docs/archit
 
 Require the approved profile, bounded implementation scope, authoritative API evidence, operation/tool/handoff registry from enewbold-api-orchestration-contracts, versioned schemas, policy limits, expected host/client, acceptance criteria and unresolved gates. If a required design decision is unresolved, stop that implementation portion or create only an explicitly approved offline fixture prototype. Never infer endpoints, credentials, client support or deployment capability from an example.
 
+## Scope the scaffold
+
+For protected or mixed work consume the approved [access record](../enewbold-architecture-impact-analysis/references/access-record.md) by operation ID. Match the permitted work to the requested deliverable. For requirements only, return the handoff without code. For an approved offline exercise inject synthetic dependencies with no network, production credentials or automatic live fallback.
+
+| Target | Add only where approved | Verify independently |
+| --- | --- | --- |
+| Tier 1 | Public tool, input/output validation, bounded read adapter | Independent calls, allowlist and safe failures |
+| Tier 2 | Trusted context provider, operation policy, tenant-scoped credential resolver when needed, isolated downstream adapter | Reject wrong subject, account, audience, object or action before downstream access. Restrict result delivery |
+| Tier 3 | Applicable protected controls plus versioned transitions, approval verification, correlation, idempotency and recovery | Reauthorize workers, callbacks and status reads. Test restart, stale approval, duplicate delivery and ambiguous effects |
+
+Use the public reference core only for portable conventions outside Tier 1. Never simulate a missing authorization check with an allow-all default. Code approval, live tests and deployment have separate scopes.
+
 ## Workflow
 
 1. Inspect the consuming repository and existing conventions. Preserve unrelated files and accepted decisions; do not overwrite working scaffolds. Identify local Node.js and actual deployment runtime constraints. Select Tier 1 by preference only when requirements qualify; do not introduce Azure, SQL, Dataverse, tenant auth, durable state or UI by default.

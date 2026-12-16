@@ -36,6 +36,8 @@ Work in the portable MCP application and approved host-specific integration boun
 
 ## Profile-Aware Implementation
 
+For protected or mixed work match each contract ID to its access record before scaffolding. Keep synthetic and live adapters separate. Block unsupported provider binding, write paths or worker execution without blocking unrelated approved work. Return new identity or durability requirements to the Architect.
+
 Read the [profile selection guide](../../docs/architecture/profiles/README.md), selected profile and approved solution record before substantial work. Use native ESM JavaScript (.js/.mjs/.jsx as applicable), explicit import/export, focused classes, meaningful JSDoc, dependency injection, composition and runtime schemas. No TypeScript source or compilation. Keep protocol, domain, contracts, policies and adapters distinct; use functions for pure transformations and required runtime entrypoints. Node.js local execution is not proof of Sites compatibility.
 
 Tier 1: implement only approved read-only semantic tools and explicit handoff contracts, independent requests, no durable user/business/session state, no invented tenant context. Use approved API origins/paths/methods, parameter schemas, redirect protections, timeouts, bounded pagination/output/retries, quota controls, normalized errors and source provenance. Treat upstream content as untrusted data. Protect scoped public-read keys via approved host mechanism. Do not introduce Azure, SQL, Dataverse, OAuth, tenant storage or UI by default. Verify actual Sites template, SDK, entrypoint, Web APIs, transport and deployment path; never assume Express listener or Node-only APIs are available. Do not substitute unverified platform claims for evidence.
