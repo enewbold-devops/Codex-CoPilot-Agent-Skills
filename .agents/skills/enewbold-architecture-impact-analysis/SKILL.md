@@ -1,6 +1,6 @@
 ---
 name: enewbold-architecture-impact-analysis
-description: Analyze architecture impact and profile fit for public stateless MCP, enterprise integrations and durable orchestration. Use before substantial changes to boundaries, MCP contracts, APIs, data ownership, identity, state, hosting, UI or other cross-cutting behavior. Identify gates, risks, alternatives, ADR/security review needs and Principal Engineer decisions; do not implement production code.
+description: Assess solution tiers, engineering access and identity requirements before scaffolding public, enterprise or durable MCP work. Use for requirements planning, mixed trust boundaries, government clouds, GSRC, MCAG, mission access, contractor evidence reviews or substantial changes to contracts, data ownership, state, hosting or UI. Identify risks, alternatives and decisions requiring architecture or security review. Do not implement production code.
 ---
 
 # ENewbold Architecture Impact Analysis Skill
@@ -16,6 +16,12 @@ Read the [profile selection guide](../../../docs/architecture/profiles/README.md
 For Tier 1 evaluate authoritative API docs/rights, data classification, approved read semantics, independent requests, user value, host compatibility, and public abuse controls. Verify Site access, Sites execution, external anonymous MCP and plugin distribution separately when required. Do not invent Azure, tenancy, SQL, Dataverse or UI. A hosting incompatibility alone does not imply Tier 2; propose an approved stateless alternative. Retain applicable Tier 2/3 controls, including workflow durability, authorization, idempotency, recovery and audit in Tier 3.
 
 Evaluate native ESM JavaScript classes, JSDoc, runtime schemas, composition, isolated adapters and justified dependencies; no TypeScript source/compilation. Distinguish API inventory, semantic tool contracts, handoff fields and runtime plugin guidance from server enforcement. Record gate status, evidence source/date, N/A rationale, owners and decisions.
+
+## Before solution design
+
+For protected, mixed, durable or unclear work, use the [access and identity procedure](references/access-and-identity.md) and [worksheet](references/access-record.md). Classify target requirements separately from permitted work now. Perform this assessment even if architecture approval is pending. For a requirements-only request, return the worksheet, decisions and acceptance criteria. Stop before solution design, implementation or provisioning.
+
+For federated governance, contractor access or GSRC/MCAG reviews, also apply the [mission review](references/mission-review.md). For a purely public path, retain the Tier 1 opportunity process. Do not impose a mission review on unrelated work.
 
 ## Workflow
 

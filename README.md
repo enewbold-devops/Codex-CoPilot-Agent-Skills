@@ -69,9 +69,17 @@ Ask the Engineering Lead: `Use enewbold-tier1-opportunity-assessment to assess t
 
 Use the actual source URLs and non-sensitive inputs. A candidate or bounded prototype is not a release approval. Verify skill discovery in both harnesses separately.
 
+## Assess enterprise and mixed requests before design
+
+Ask the Engineering Lead to use [architecture impact analysis](.agents/skills/enewbold-architecture-impact-analysis/SKILL.md).
+
+> Assess an offline exercise that compares a supplier assignment with private collaboration permissions. Separate reading existing approvals from running a future approval workflow. Return the target tier, allowed work today, identity requirements, evidence gaps and tests. Use fictional data only. Do not implement or connect.
+
+Expect an [access record](.agents/skills/enewbold-architecture-impact-analysis/references/access-record.md) before contracts or code. For federated access reviews, use the optional [mission review](.agents/skills/enewbold-architecture-impact-analysis/references/mission-review.md). Check [synthetic scenarios](docs/architecture/profiles/assessment-scenarios.md) in each harness.
+
 ## Contract-driven JavaScript scaffolding
 
-After Tier 1 qualification, use `enewbold-api-orchestration-contracts` to produce the approved operation/tool/handoff registry and then `enewbold-javascript-oop-scaffolding` to implement native JavaScript classes. The bundled reference core runs offline with `npm test`; it is not a deployed MCP server. Verify real SDK protocol and hosting gates separately.
+After the applicable profile and design scope are approved, use `enewbold-api-orchestration-contracts` to produce the approved operation/tool/handoff registry and then `enewbold-javascript-oop-scaffolding` to implement native JavaScript classes. The bundled reference core runs offline with `npm test`; it is not a deployed MCP server. Verify real SDK protocol and hosting gates separately.
 
 ## Runtime plugin workflows
 

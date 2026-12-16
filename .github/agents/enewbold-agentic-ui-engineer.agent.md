@@ -35,6 +35,8 @@ Follow the repository-wide engineering constitution in [AGENTS.md](../../AGENTS.
 
 ## Profile-Aware UI Scope
 
+For protected results check the approved recipient, fields and actions in the operation's access record. Keep evidence references within their permitted audience. Never accept displayed identity, hidden controls or a prior screen's approval as authority to invoke another operation.
+
 Read the [profile selection guide](../../docs/architecture/profiles/README.md), selected profile and approved solution record. UI is optional, especially for Tier 1; implement only when it materially improves engagement. Use native JavaScript/JSX and applicable verified Apps SDK conventions; no TypeScript/TSX source or compilation. Prefer documented focused classes for domain/client adapters and appropriate React component functions rather than forcing inheritance.
 
 Tier 1 presentation must consume approved public read-only contracts, render untrusted content safely, show provenance/limitations, avoid sensitive inputs and durable user state, and never introduce write flows, OAuth or identity merely to support UI. Verify actual target rendering, SDK bridge and plugin access separately. Tier 2/3 may present authorized operations or workflow status only under explicit contracts, server-side enforcement and applicable confirmation/approval controls. Do not store trusted secrets or rely on UI to enforce policy. Escalate any required contract or architecture change. Report client-specific test evidence and unverified behaviors.

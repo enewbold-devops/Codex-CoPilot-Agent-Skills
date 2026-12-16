@@ -13,6 +13,8 @@ Review real technical access controls rather than relying on agent instructions 
 
 Read the [profile selection guide](../../../docs/architecture/profiles/README.md) and solution record. Confirm an actual approved Azure dependency before activating this review. For Sites-only Tier 1 without Azure access, record justified N/A and route host access, scoped public-read secrets and deployment controls to the Security Reviewer under the Tier 1 profile. Do not provision Azure merely to satisfy the checklist. Escalate material host/profile changes. For Tier 3 review worker, queue, workflow, callback and deployment identities separately where applicable. Use direct evidence of permissions; mark inaccessible live configuration NOT VERIFIED or BLOCKED.
 
+Map the [access record](../enewbold-architecture-impact-analysis/references/access-record.md) to each Azure trust hop. Separate the calling client, MCP API, hosted workload, downstream resource principal and deployment identity. Check delegated vs application permissions, token audience, consent and cloud for each. Verify that a valid host identity cannot substitute for downstream ERP authorization. Check that inbound tokens never pass through to another audience.
+
 ## Workflow
 
 1. Build the access matrix.

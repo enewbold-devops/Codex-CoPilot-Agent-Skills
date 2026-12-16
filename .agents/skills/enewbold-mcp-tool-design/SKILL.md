@@ -17,6 +17,8 @@ Document authoritative operation source/version, approved method/path/parameters
 
 Require native ESM JavaScript/OOP/JSDoc and runtime validation. Plan negative tests for malformed input, forbidden operations/URLs, sensitive output, resource bounds, concurrent independent requests and applicable identity/write/recovery risks. READY FOR IMPLEMENTATION is scoped contract readiness, not deployment or publication approval.
 
+For protected tools trace each operation ID to the [access record](../enewbold-architecture-impact-analysis/references/access-record.md). Document who requests, who executes, whose data is involved and who receives the result. Keep trusted authorization context out of caller-controlled arguments. Treat separate reads, joins, exports and mutations as distinct authorization checks.
+
 ## Workflow
 
 1. Define the capability.
