@@ -7,6 +7,8 @@ description: Design an evidence-backed API operation inventory, semantic MCP cap
 
 Follow [AGENTS.md](../../../AGENTS.md), [profile selection](../../../docs/architecture/profiles/README.md), the selected profile, consuming solution record and accepted ADRs. The Solution Architect owns design; the MCP Platform Engineer consumes approved contracts. Use [registry guidance](references/registry-design.md), [review checklist](references/contract-review.md), and the [registry example](assets/example-registry.json). The example is synthetic, not a real API or a production contract.
 
+For protected, mixed or durable work, join the [access record](../enewbold-architecture-impact-analysis/references/access-record.md) to the registry by operation ID in the architecture documentation. Keep the registry schema intact. For every tool, handoff and result, identify the executing actor, trusted tenant or account binding, required rights and recipient. Recheck each downstream operation independently. Keep unverified entities, paths or grants in the gap list without inventing registry values. Return DESIGN BLOCKED for dependent work.
+
 ## Workflow
 
 1. Establish scope and evidence. Read the opportunity assessment, approved profile, intended users, allowed data and operations, source rights, constraints and approval state. For a new Tier 1 opportunity use enewbold-tier1-opportunity-assessment first. Separate verified, proposed, blocked and unverified claims. Do not silently approve a profile or vendor operation.

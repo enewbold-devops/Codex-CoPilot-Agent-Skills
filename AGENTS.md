@@ -64,6 +64,8 @@ Select and record the architecture profile before substantial solution design, s
 
 Tier 1 is the first candidate for new public opportunities, not automatic deployment approval. For an existing solution, inspect accepted ADRs, requirements, data flows and trust boundaries before classifying; never downgrade security by assuming Tier 1. If classification or a mandatory capability is unverified, remain in discovery or safe prototyping. Escalate significant changes or hosting exceptions to the Principal Engineer.
 
+For protected, durable, mixed or uncertain work, route pre-design assessment through [architecture impact analysis](.agents/skills/enewbold-architecture-impact-analysis/SKILL.md). Pass each operation's target tier, current work limits, identity requirements and unresolved evidence through handoffs. A planning request ends with requirements and decisions. No profile or agent instruction authorizes live access.
+
 Use minimum justified infrastructure. Azure, SQL, Dataverse, UI, end-user identity and persistence are not shared prerequisites. Apply conditional sections only when relevant; never mark a real security obligation N/A for convenience.
 
 External public APIs and SaaS platforms remain authoritative for their domain unless an accepted ADR establishes otherwise. Do not create unnecessary replicas. Tier 1 MUST NOT depend on application-managed durable business, user, credential, session or workflow state. For Tiers 2/3 persist only approved necessary state, such as tenant configuration, encrypted authorization material, integration state, support correlation identifiers and required workflow state. Retrieve transactional data from its authoritative source.

@@ -19,6 +19,10 @@ Governed by [AGENTS.md](../../../AGENTS.md). Select the minimum profile satisfyi
 
 Report PASS, FAIL, BLOCKED, NOT VERIFIED or justified N/A for individual checks. Mandatory gates cannot be waived by a score. Do not label a genuine security obligation N/A. Production release requires applicable gates passed.
 
+## Access and identity before scaffolding
+
+For protected, mixed, durable or unclear work use [architecture impact analysis](../../../.agents/skills/enewbold-architecture-impact-analysis/SKILL.md) to record the target tier, permitted engineering work and identity requirements per operation. A solution tier never grants access. Record a candidate even when live use is blocked. Use the [worksheet](../../../.agents/skills/enewbold-architecture-impact-analysis/references/access-record.md) inline during discovery. For public-only discovery keep the Tier 1 assessment.
+
 ## Consuming solution record
 
 Copy the following to `docs/architecture/solution-profile.md` in the consuming repository; record links to the framework revision and evidence. This is a template, not an accepted project decision.
@@ -33,6 +37,7 @@ Copy the following to `docs/architecture/solution-profile.md` in the consuming r
 - Data classification, privacy and permitted parameters:
 - Allowed operations and side effects:
 - Identity, tenancy and authorization:
+- Applicable operation IDs, identity hops, permitted engineering scope, evidence and exclusions:
 - State and persistence:
 - Runtime, transport, hosting and deployment:
 - Site access, external MCP access, plugin distribution:

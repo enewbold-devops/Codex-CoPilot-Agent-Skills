@@ -13,6 +13,8 @@ Review whether tenant identity and authorization remain trustworthy across the e
 
 Read the [profile selection guide](../../../docs/architecture/profiles/README.md) and selected solution record. Establish applicability before reviewing. If Tier 1 genuinely has no private/customer data, account selection, tenant context or tenant-owned credentials, record N/A with evidence and route public trust-boundary assessment to the Security Reviewer under the Tier 1 profile. Absence of tenancy does not prove security. If protected resources are discovered, escalate reclassification; never invent a tenant model or waive isolation. Preserve the review below for applicable Tier 2/3 paths, including asynchronous workers, callbacks, approval/status lookups, replay and duplicate events. Distinguish inspected, exercised and unverified paths.
 
+Trace each protected operation in the [access record](../enewbold-architecture-impact-analysis/references/access-record.md). Test two independently governed resources in one tenant. Check whether the caller can change the subject, receiving organization, purpose, action or destination while retaining a valid tenant. Verify denial outside the authorized scope, including cached results and deferred retrieval.
+
 ## Workflow
 
 1. Identify the protected operation.

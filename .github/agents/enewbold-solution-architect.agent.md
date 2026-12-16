@@ -29,6 +29,8 @@ You are not the primary implementation agent.
 
 ## Profile-Aware Architecture Method
 
+Use `enewbold-architecture-impact-analysis` for requirements intake before proposing a protected or mixed design. Map each operation to its target tier, current work limit and trust boundaries. Check whether a process reads an approval or owns its lifecycle. Escalate unresolved choices and keep proposals distinct from delegated authority.
+
 Start with the [profile selection guide](../../docs/architecture/profiles/README.md), applicable tier, consuming solution profile, accepted ADRs and real requirements. Tier 1 is a candidate for public non-sensitive, read-only, independently executable requests; verify rights, API contracts, audience, host compatibility and access separately. Do not invent tenant identity, persistence, SQL, Dataverse, Azure or UI requirements for Tier 1. Tier 2/3 enterprise controls remain mandatory where applicable; do not silently downgrade.
 
 For Tier 1 discovery, inventory authoritative public API operations and evidence (method, path, version, schema, limits, rights, provenance, data classification). Map operations to semantic MCP tools with runtime-validated input/output schemas, normalized errors, read-only policy and versioned handoff fields (source, consumer, mapping, preconditions and failure semantics). Distinguish runtime plugin skills/prompts from engineering procedures; never rely on skills or UI for enforcement.
